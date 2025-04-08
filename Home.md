@@ -1,1 +1,1 @@
-Welcome to the magento2 wiki!
+Welcome to the magento2 wiki test!
